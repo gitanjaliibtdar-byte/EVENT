@@ -1,6 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
 :root {
+  --primary: #ff3030;
+  --primary-dark: #c90000;
   --color: #ff0000;
   --bg: #0b0b0b;
+  --surface: rgb(0, 0, 0);
+  --surface-light: #222;
+  --text: #ffffff;
+  --muted: #b5b5b5;
+  --border: #333;
+
 }
 
 * {
@@ -119,9 +129,9 @@ section h2::after {
 }
 
 .car h1 {
+    font-weight: 800px;
     font-size: clamp(45px, 9vw, 100px);
     letter-spacing: 5px;
-    font-weight: 800;
     animation: fadeUp 1s ease both;
 }
 
@@ -177,6 +187,8 @@ section h2::after {
 .about {
     text-align: center;
     background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
 }
 
 .about h2 {
@@ -215,9 +227,9 @@ section h2::after {
 }
 
 .schedule-card {
-    background: var(--surface-light);
+    background: var(--surface);
     border: 1px solid var(--border);
-    border-left: 4px solid var(--primary);
+    border-left: 2px solid var(--primary);
     border-radius: 8px;
     padding: 30px;
     text-align: left;
@@ -225,10 +237,12 @@ section h2::after {
 }
 
 .schedule img{
-   width: auto;
+  width: auto;
   height: 200px;
   object-fit: contain;
   border-radius: 2px;
+  padding: 2px;
+  border-color: #a40000;
 
 }
 
@@ -250,6 +264,143 @@ section h2::after {
 
 .schedule-card p {
     color: var(--muted);
+}
+
+/*9. REGISTRATION FORM*/
+
+.register {
+    background: var(--bg);
+    text-align: center;
+}
+
+.register h2 {
+    color: var(--primary);
+}
+
+.register h2::after {
+    margin: 15px auto;
+}
+
+.register form {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 40px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 20px 30px 70px rgba(89, 24, 24, 0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+.register label {
+    color: #ddd;
+    font-weight: 500;
+}
+
+.register input,
+.register select,
+.register textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #483f3f;
+    background: #101010;
+    color: white;
+    border-radius: 5px;
+    font: inherit;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.register input:focus,
+.register select:focus,
+.register textarea:focus {
+    outline: none;
+    border-color: #a40000;
+    box-shadow: 0 0 0 3px rgba(79, 20, 20, 0.12);
+}
+
+.register input:user-invalid {
+    border-color: #ff3030;
+}
+
+.register textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.register button {
+    padding: 15px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register button:hover {
+    background:var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+
+/*10. FOOTER*/
+
+.footer {
+    text-align: center;
+    background: #050505;
+    padding: 50px 8% 20px;
+    border-top: 1px solid var(--border);
+}
+
+.footer h2 {
+    letter-spacing: 4px;
+}
+
+.footer h2 span {
+    color: var(--primary);
+}
+
+.footer p {
+    color: var(--muted);
+    margin: 10px 0;
+}
+
+.back-top {
+    display: inline-block;
+    color: var(--primary);
+    text-decoration: none;
+    margin: 20px 0;
+    transition: 0.3s;
+}
+
+.back-top:hover {
+    color: white;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+/*11. ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 
